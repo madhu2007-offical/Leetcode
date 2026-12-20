@@ -103,6 +103,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madhu2007-offical/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhu2007-offical/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
 | [0208-implement-trie-prefix-tree](https://github.com/madhu2007-offical/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0819-most-common-word](https://github.com/madhu2007-offical/Leetcode/tree/master/0819-most-common-word) |
 | [1096-brace-expansion-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -223,6 +224,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | ------- |
 | [0011-container-with-most-water](https://github.com/madhu2007-offical/Leetcode/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/madhu2007-offical/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/madhu2007-offical/Leetcode/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/madhu2007-offical/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/madhu2007-offical/Leetcode/tree/master/0136-single-number) |
@@ -464,6 +466,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhu2007-offical/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/madhu2007-offical/Leetcode/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/madhu2007-offical/Leetcode/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/madhu2007-offical/Leetcode/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/madhu2007-offical/Leetcode/tree/master/0216-combination-sum-iii) |
@@ -490,6 +493,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
 | [0835-image-overlap](https://github.com/madhu2007-offical/Leetcode/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/madhu2007-offical/Leetcode/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/madhu2007-offical/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -1076,6 +1080,14 @@ The goal is straightforward: consistent, measurable progress toward interview re
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/madhu2007-offical/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
 
 <br/>
