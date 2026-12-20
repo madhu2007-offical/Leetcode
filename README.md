@@ -411,6 +411,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/madhu2007-offical/Leetcode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/madhu2007-offical/Leetcode/tree/master/0062-unique-paths) |
 | [0258-add-digits](https://github.com/madhu2007-offical/Leetcode/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madhu2007-offical/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -736,6 +737,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | ------- |
 | [0010-regular-expression-matching](https://github.com/madhu2007-offical/Leetcode/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/madhu2007-offical/Leetcode/tree/master/0044-wildcard-matching) |
+| [0060-permutation-sequence](https://github.com/madhu2007-offical/Leetcode/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/madhu2007-offical/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/madhu2007-offical/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/madhu2007-offical/Leetcode/tree/master/0394-decode-string) |
