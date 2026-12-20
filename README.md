@@ -196,6 +196,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [3331-find-subtree-sizes-after-changes](https://github.com/madhu2007-offical/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/madhu2007-offical/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3666-minimum-operations-to-equalize-binary-string](https://github.com/madhu2007-offical/Leetcode/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/madhu2007-offical/Leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/madhu2007-offical/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/madhu2007-offical/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -445,6 +446,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [3524-find-x-value-of-array-i](https://github.com/madhu2007-offical/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/madhu2007-offical/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/madhu2007-offical/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3666-minimum-operations-to-equalize-binary-string](https://github.com/madhu2007-offical/Leetcode/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/madhu2007-offical/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/madhu2007-offical/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/madhu2007-offical/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -587,6 +589,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [3310-remove-methods-from-project](https://github.com/madhu2007-offical/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/madhu2007-offical/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/madhu2007-offical/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3666-minimum-operations-to-equalize-binary-string](https://github.com/madhu2007-offical/Leetcode/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 ## Graph Theory
 |  |
 | ------- |
@@ -748,6 +751,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/madhu2007-offical/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/madhu2007-offical/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2336-smallest-number-in-infinite-set](https://github.com/madhu2007-offical/Leetcode/tree/master/2336-smallest-number-in-infinite-set) |
+| [3666-minimum-operations-to-equalize-binary-string](https://github.com/madhu2007-offical/Leetcode/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -816,6 +820,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [2076-process-restricted-friend-requests](https://github.com/madhu2007-offical/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/madhu2007-offical/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/madhu2007-offical/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3666-minimum-operations-to-equalize-binary-string](https://github.com/madhu2007-offical/Leetcode/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 ## Tree
 |  |
 | ------- |
