@@ -422,6 +422,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0060-permutation-sequence](https://github.com/madhu2007-offical/Leetcode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/madhu2007-offical/Leetcode/tree/master/0062-unique-paths) |
 | [0258-add-digits](https://github.com/madhu2007-offical/Leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/madhu2007-offical/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madhu2007-offical/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/madhu2007-offical/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0843-guess-the-word](https://github.com/madhu2007-offical/Leetcode/tree/master/0843-guess-the-word) |
@@ -1109,6 +1110,10 @@ The goal is straightforward: consistent, measurable progress toward interview re
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/madhu2007-offical/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 <br/>
