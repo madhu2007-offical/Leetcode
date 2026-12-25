@@ -427,6 +427,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0258-add-digits](https://github.com/madhu2007-offical/Leetcode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/madhu2007-offical/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madhu2007-offical/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/madhu2007-offical/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0843-guess-the-word](https://github.com/madhu2007-offical/Leetcode/tree/master/0843-guess-the-word) |
 | [0866-prime-palindrome](https://github.com/madhu2007-offical/Leetcode/tree/master/0866-prime-palindrome) |
@@ -567,6 +568,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0399-evaluate-division](https://github.com/madhu2007-offical/Leetcode/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/madhu2007-offical/Leetcode/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/madhu2007-offical/Leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/madhu2007-offical/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/madhu2007-offical/Leetcode/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/madhu2007-offical/Leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -589,6 +591,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0301-remove-invalid-parentheses](https://github.com/madhu2007-offical/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/madhu2007-offical/Leetcode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/madhu2007-offical/Leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/madhu2007-offical/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/madhu2007-offical/Leetcode/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -773,6 +776,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0078-subsets](https://github.com/madhu2007-offical/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/madhu2007-offical/Leetcode/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/madhu2007-offical/Leetcode/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/madhu2007-offical/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/madhu2007-offical/Leetcode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/madhu2007-offical/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/madhu2007-offical/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
