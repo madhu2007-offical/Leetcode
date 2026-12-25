@@ -234,6 +234,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0033-search-in-rotated-sorted-array](https://github.com/madhu2007-offical/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/madhu2007-offical/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/madhu2007-offical/Leetcode/tree/master/0039-combination-sum) |
+| [0053-maximum-subarray](https://github.com/madhu2007-offical/Leetcode/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/madhu2007-offical/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/madhu2007-offical/Leetcode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/madhu2007-offical/Leetcode/tree/master/0162-find-peak-element) |
@@ -357,6 +358,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | [0022-generate-parentheses](https://github.com/madhu2007-offical/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/madhu2007-offical/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/madhu2007-offical/Leetcode/tree/master/0044-wildcard-matching) |
+| [0053-maximum-subarray](https://github.com/madhu2007-offical/Leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/madhu2007-offical/Leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/madhu2007-offical/Leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/madhu2007-offical/Leetcode/tree/master/0115-distinct-subsequences) |
@@ -987,6 +989,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/madhu2007-offical/Leetcode/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/madhu2007-offical/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/madhu2007-offical/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/madhu2007-offical/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
