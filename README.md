@@ -821,6 +821,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/madhu2007-offical/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/madhu2007-offical/Leetcode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/madhu2007-offical/Leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/madhu2007-offical/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/madhu2007-offical/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/madhu2007-offical/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -987,6 +988,7 @@ The goal is straightforward: consistent, measurable progress toward interview re
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/madhu2007-offical/Leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/madhu2007-offical/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0843-guess-the-word](https://github.com/madhu2007-offical/Leetcode/tree/master/0843-guess-the-word) |
 ## Binary Search Tree
